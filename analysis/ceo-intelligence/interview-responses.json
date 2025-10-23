@@ -1,0 +1,130 @@
+{
+  "tripInfo": {
+    "date": "",
+    "location": "Al Zulfi",
+    "duration": "",
+    "participants": ["CEO Abdullah Al-Odhaib", "Strategic AI Assistant"]
+  },
+  "theme1_bigPicture": {
+    "legacyVision": {
+      "question": "What's the one chapter you want to be remembered for?",
+      "response": "",
+      "followUp": "",
+      "insights": []
+    },
+    "endgameDefinition": {
+      "question": "What does 'scale' really mean to you?",
+      "response": "",
+      "followUp": "",
+      "insights": []
+    },
+    "anotherMeBlueprint": {
+      "question": "One year from today, if I've been 100% successful, what does that look like?",
+      "response": "",
+      "followUp": "",
+      "insights": []
+    }
+  },
+  "theme2_painPoints": {
+    "dailyFriction": {
+      "question": "Walk me through yesterday - what was the first thing that made you frustrated?",
+      "response": "",
+      "followUp": "",
+      "insights": []
+    },
+    "blackBoxProblems": {
+      "question": "What part of your business feels like a 'black box' to you?",
+      "response": "",
+      "followUp": "",
+      "insights": []
+    },
+    "top5Numbers": {
+      "question": "If you had a perfect dashboard, what are the top 5 numbers you'd want to see every morning?",
+      "response": "",
+      "followUp": "",
+      "insights": []
+    }
+  },
+  "theme3_techAI": {
+    "pastFailures": {
+      "question": "Walk me through one of those failed experiences - what was the original promise?",
+      "response": "",
+      "followUp": "",
+      "insights": []
+    },
+    "aiScope": {
+      "question": "What's the dream scenario for AI? What's the nightmare scenario?",
+      "response": "",
+      "followUp": "",
+      "insights": []
+    },
+    "currentSystems": {
+      "question": "What's the main bottleneck in the company's technology?",
+      "response": "",
+      "followUp": "",
+      "insights": []
+    }
+  },
+  "theme4_operatingSystem": {
+    "communication": {
+      "question": "What does your perfect communication rhythm look like?",
+      "response": "",
+      "followUp": "",
+      "insights": []
+    },
+    "innerCircle": {
+      "question": "Who are the 'pillars' in this company?",
+      "response": "",
+      "followUp": "",
+      "insights": []
+    },
+    "decisionMaking": {
+      "question": "How do you prefer to make decisions?",
+      "response": "",
+      "followUp": "",
+      "insights": []
+    }
+  },
+  "researchBasedQuestions": {
+    "verification": {
+      "leadershipStructure": "",
+      "subsidiaryOperations": "",
+      "projectPortfolio": ""
+    },
+    "competitivePositioning": {
+      "differentiation": "",
+      "roshnStrategy": "",
+      "marketPosition": ""
+    },
+    "nhcPartnership": {
+      "currentRelationship": "",
+      "expansionPlans": "",
+      "alFursanOpportunity": ""
+    },
+    "ipoReadiness": {
+      "timeline": "",
+      "challenges": "",
+      "risks": ""
+    },
+    "alZulfiFC": {
+      "integrationStrategy": "",
+      "realEstateConnection": "",
+      "communityEngagement": ""
+    }
+  },
+  "insights": {
+    "leadershipStyle": "",
+    "riskProfile": "",
+    "communicationPreferences": "",
+    "decisionPatterns": "",
+    "painPointPriorities": [],
+    "solutionPreferences": [],
+    "trustBuildingFactors": []
+  },
+  "nextSteps": {
+    "immediateActions": [],
+    "quickWins": [],
+    "strategicInitiatives": [],
+    "followUpQuestions": []
+  }
+}
